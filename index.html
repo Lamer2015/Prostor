@@ -148,7 +148,7 @@
   <header>
     <div class="hrow">
       <div style="flex:1">
-        <div class="logo">ПРОСТОР<span>.Заказ</span><span class="verpill">v2</span></div>
+        <div class="logo" onclick="go('catalog')" style="cursor:pointer">ПРОСТОР<span>.Заказ</span><span class="verpill">v3</span></div>
         <div class="sub" id="subLine">Магазин «Простор», с. Рождествено · демо</div>
       </div>
       <button class="basket-btn" onclick="go('cart')">🛒<span class="basket-badge" id="bBadge"></span></button>
@@ -243,6 +243,7 @@
       <p>Выберите себя из списка. В демо вход без пароля; в рабочей версии — по коду из СМС. Директор управляет ценами, товарами и составом команды; сотрудник — заказами и наличием.</p>
     </div>
     <div class="staff-list" id="staffList"></div>
+    <p class="notice" style="margin-top:14px">Регистрация сотрудников — только через директора: войдите директором → вкладка «Сотрудники» → «Добавить сотрудника» (ФИО, телефон, должность). Список выше — демо-пример; уволили сотрудника — удалили из списка, вход закрыт. В рабочей версии вход — по коду из СМС.</p>
     <button class="link-btn" onclick="go('profile')">← Назад</button>
   </section>
 
