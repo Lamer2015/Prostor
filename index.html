@@ -148,7 +148,7 @@
   <header>
     <div class="hrow">
       <div style="flex:1">
-        <div class="logo" onclick="go('catalog')" style="cursor:pointer">ПРОСТОР<span>.Заказ</span><span class="verpill">v3</span></div>
+        <div class="logo" onclick="go('catalog')" style="cursor:pointer">ПРОСТОР<span>.Заказ</span><span class="verpill">v4</span></div>
         <div class="sub" id="subLine">Магазин «Простор», с. Рождествено · демо</div>
       </div>
       <button class="basket-btn" onclick="go('cart')">🛒<span class="basket-badge" id="bBadge"></span></button>
@@ -534,7 +534,7 @@ function logout(){ me=null; save(); updateTabs(); go("profile"); }
 // ================= СОТРУДНИКИ =================
 function renderStaffList(){
   document.getElementById("staffList").innerHTML = DB.staff.map((s,i)=>
-    `<button onclick="staffLogin(${i})"><b>${s.fio}</b><br><small style="color:var(--muted)">${s.position} · ${s.phone}</small></button>`).join("");
+    `<button onclick="staffLogin(${i})" style="display:flex;align-items:center;justify-content:space-between;gap:10px"><span><b>${s.fio}</b><br><small style="color:var(--muted)">${s.position} · ${s.phone}</small></span><span style="font-weight:800;color:var(--green);white-space:nowrap">Войти →</span></button>`).join("\n");
 }
 function staffLogin(i){
   me = {...DB.staff[i], type:"staff"};
